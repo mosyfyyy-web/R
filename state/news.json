@@ -2898,5 +2898,15 @@
   "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej4551?af=R",
   "score": 4.0,
   "summary": "该研究报道了在危海（Mare Crisium）的热流测量结果，这是人类首次在月球上进行的机器人热流测量。这一成果获取了宝贵的月球内部热状态数据，对理解月球热演化历史具有重要意义。"
+ },
+ {
+  "time": "2026-11-30 15:53",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "Missing Carbon on a sub-Neptune: The Carbon-poor, High-Metallicity Atmosphere of GJ 9827d",
+  "link": "https://arxiv.org/abs/2611.35110",
+  "score": 4.0,
+  "summary": "发现亚海王星GJ 9827d具有贫碳、高金属丰度的大气层。这一观测结果对系外行星大气成分的多样性及其形成机制提供了关键约束。"
  }
 ]
