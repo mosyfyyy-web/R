@@ -2908,5 +2908,35 @@
   "link": "https://arxiv.org/abs/2611.35110",
   "score": 4.0,
   "summary": "发现亚海王星GJ 9827d具有贫碳、高金属丰度的大气层。这一观测结果对系外行星大气成分的多样性及其形成机制提供了关键约束。"
+ },
+ {
+  "time": "2026-12-01 05:11",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "Inside the global effort to make sense of AI’s massive Riemann proof",
+  "link": "https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof",
+  "score": 4.0,
+  "summary": "《科学》新闻深入报道了全球科研人员试图理解AI生成的庞大黎曼猜想证明的合作努力。这一进展展示了AI在复杂数学证明中的应用及其验证面临的挑战。"
+ },
+ {
+  "time": "2026-12-01 05:11",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "物理与化学",
+  "title": "Biologists are learning to love quantum computers. Here’s why",
+  "link": "https://www.nature.com/articles/d41586-026-03882-7",
+  "score": 4.0,
+  "summary": "《自然》探讨了生物学家如何开始接纳并利用量子计算机来解决复杂的生命科学问题。文章分析了量子计算在生物学研究中的应用潜力和未来趋势。"
+ },
+ {
+  "time": "2026-12-01 05:11",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+  "link": "https://www.nature.com/articles/d41586-026-03898-z",
+  "score": 4.0,
+  "summary": "《自然》分析了对58万条ChatGPT消息的研究，揭示了科学家在实际科研工作中如何使用人工智能。这项研究展现了AI工具在学术界被采纳的真实模式和规模。"
  }
 ]
