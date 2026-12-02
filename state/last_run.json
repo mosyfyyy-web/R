@@ -1,5 +1,5 @@
 {
- "time": "2026-12-01 18:38",
+ "time": "2026-12-02 16:44",
  "sources": {
   "NASA": 10,
   "ESA": "失败: not well-formed (invalid token): line 46, column 39",
@@ -11,7 +11,8 @@
   "PNAS": 12,
   "arXiv astro-ph": 12
  },
- "new_items": 15,
- "kept": 1,
- "raindrop": "ok, 添加 1 条"
+ "new_items": 33,
+ "kept": 13,
+ "raindrop": "ok, 添加 13 条",
+ "pushed": 1
 }

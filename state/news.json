@@ -2948,5 +2948,135 @@
   "link": "https://www.science.org/content/article/new-sustainability-metric-measures-every-nation-s-bond-nature",
   "score": 4.0,
   "summary": "《科学》新闻报道了一项衡量每个国家与自然联系的新可持续性指标。该指标为评估国家级生态与可持续发展提供了新的量化视角。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "NASA",
+  "kind": "新闻",
+  "field": "生命科学",
+  "title": "NASA Launches Foundation Model to Support Medical Research",
+  "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+  "score": 4.0,
+  "summary": "NASA推出了旨在支持医学研究的基础模型。该技术有望为医学数据分析和相关研究提供新的AI工具支持。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "Does AI threaten cryptography? Here’s what you need to know",
+  "link": "https://www.science.org/content/article/does-ai-threaten-cryptography-here-s-what-you-need-know",
+  "score": 4.0,
+  "summary": "探讨了人工智能是否对现代密码学构成威胁。文章梳理了相关背景和公众需要了解的核心信息。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "生命科学",
+  "title": "Gruesome feeding behavior of deep-sea anglerfish captured for first time",
+  "link": "https://www.science.org/content/article/gruesome-feeding-behavior-deep-sea-anglerfish-captured-first-time",
+  "score": 4.0,
+  "summary": "科学界首次捕捉到了深海琵琶鱼令人毛骨悚然的摄食行为。这为研究深海生物生态提供了珍贵的影像记录。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "生命科学",
+  "title": "Critique challenges major ‘dark proteome’ survey for new proteins",
+  "link": "https://www.science.org/content/article/critique-challenges-major-dark-proteome-survey-new-proteins",
+  "score": 4.0,
+  "summary": "一项新的批判性质评对旨在寻找新蛋白质的大型“黑暗蛋白质组”调查提出了挑战。该研究引发了对相关蛋白质组学研究方法的讨论。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "地球与气候",
+  "title": "Protected areas must take future ecosystem change into account",
+  "link": "https://www.nature.com/articles/d41586-026-03909-z",
+  "score": 4.0,
+  "summary": "研究指出，保护区的规划与管理必须将未来的生态系统变化考虑在内。这对全球生物多样性保护策略具有重要指导意义。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "物理与化学",
+  "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+  "link": "https://www.nature.com/articles/s41586-026-11486-4",
+  "score": 5.0,
+  "summary": "研究人员在空穴和电子掺杂的无限层铜氧化物超导体领域取得重要进展。这对理解高温超导机制具有重大科学意义。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "AI could broaden the search for Nobel-worthy science",
+  "link": "https://www.nature.com/articles/d41586-026-03908-0",
+  "score": 4.0,
+  "summary": "探讨了人工智能如何拓宽寻找诺贝尔奖级别科学突破的搜索范围。展示了AI在加速基础科学发现方面的潜力。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "Regulators must keep testing AI systems even after initial release",
+  "link": "https://www.nature.com/articles/d41586-026-03910-6",
+  "score": 4.0,
+  "summary": "监管机构被呼吁在人工智能系统初始发布后继续进行持续测试。这对于确保AI技术长期安全可靠至关重要。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now",
+  "link": "https://www.nature.com/articles/d41586-026-03913-3",
+  "score": 4.0,
+  "summary": "Anthropic发布了量子密码破解算法，并评估了其对现有网络安全的影响。目前互联网通信暂时保持安全，但引发了对未来密码学安全的思考。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "心理与神经",
+  "title": "Brain cells for hire: scientists are using computers that run on human neurons",
+  "link": "https://www.nature.com/articles/d41586-026-03514-0",
+  "score": 4.0,
+  "summary": "科学家开始使用由人类神经元驱动的计算机系统（类脑计算）。这一突破性尝试展示了生物神经元与计算硬件结合的潜力。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "天文与航天",
+  "title": "Space arms race ramps up: nations must recommit to peace",
+  "link": "https://www.nature.com/articles/d41586-026-03891-6",
+  "score": 4.0,
+  "summary": "太空军备竞赛加剧，文章呼吁各国重新致力于太空和平。强调了维护外层空间稳定与合作的紧迫性。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "生命科学",
+  "title": "AI-designed molecules look impressive. How often do they work?",
+  "link": "https://www.nature.com/articles/d41586-026-03887-2",
+  "score": 4.0,
+  "summary": "AI设计的分子看起来令人印象深刻，但其实际成功率和有效性仍需严格检验。该文探讨了AI药物研发与分子设计的现实挑战。"
+ },
+ {
+  "time": "2026-12-02 16:44",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "Discovery of an Atira Class Venus Co-orbital Asteroid: 2026 LO4",
+  "link": "https://arxiv.org/abs/2612.00135",
+  "score": 4.0,
+  "summary": "报告了发现一颗阿蒂拉型（Atira class）金星共轨道小行星：2026 LO4。丰富了近地小行星和太阳系小型天体的观测样本。"
  }
 ]
