@@ -3258,5 +3258,95 @@
   "link": "https://arxiv.org/abs/2612.02578",
   "score": 4.0,
   "summary": "提出了一种利用层析21厘米氢气与宇宙微波背景辐射（CMB）互相关揭示宇宙黑暗时代的新途径。这为探测宇宙极早期演化开辟了观测新视角。"
+ },
+ {
+  "time": "2026-12-04 15:44",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "生命科学",
+  "title": "Ancient islanders ferried wallabies across the open sea",
+  "link": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+  "score": 4.0,
+  "summary": "研究发现古代岛屿居民曾通过船只将小袋鼠运送到公海对岸。这一考古发现揭示了早期人类与动物的互动行为。"
+ },
+ {
+  "time": "2026-12-04 15:44",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "其他",
+  "title": "More than 20,000 academic journals boast dubious ‘impact factors’",
+  "link": "https://www.science.org/content/article/more-20-000-academic-journals-boast-fake-impact-factors",
+  "score": 4.0,
+  "summary": "超过2万份学术期刊吹嘘其拥有可疑的“影响因子”。这揭示了学术出版领域的乱象和质量信任危机。"
+ },
+ {
+  "time": "2026-12-04 15:44",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "生命科学",
+  "title": "NIH wants to require grantees to post their papers as preprints",
+  "link": "https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints",
+  "score": 4.0,
+  "summary": "美国国立卫生研究院（NIH）计划要求受资助者将其论文发布为预印本。这将对学术出版生态产生重大变革。"
+ },
+ {
+  "time": "2026-12-04 15:44",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "物理与化学",
+  "title": "Quantum computers made of superconducting qubits reach milestone",
+  "link": "https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone",
+  "score": 4.0,
+  "summary": "由超导量子比特组成的量子计算机达到了重要里程碑。这推动了量子计算硬件技术的发展。"
+ },
+ {
+  "time": "2026-12-04 15:44",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "生命科学",
+  "title": "Cephalopods grow big brains in a totally unexpected way",
+  "link": "https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way",
+  "score": 4.0,
+  "summary": "研究发现头足类动物以一种完全意想不到的方式长出大脑。这为神经生物学和动物演化提供了新认知。"
+ },
+ {
+  "time": "2026-12-04 15:44",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "天文与航天",
+  "title": "A rare runaway pulsar hurtles away from home",
+  "link": "https://www.nature.com/articles/d41586-026-03915-1",
+  "score": 4.0,
+  "summary": "报道了一颗罕见的失控脉冲星以极高速度远离其家园。该研究增进了对超新星爆发及脉冲星动力学的理解。"
+ },
+ {
+  "time": "2026-12-04 15:44",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "其他",
+  "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
+  "link": "https://www.nature.com/articles/d41586-026-03969-1",
+  "score": 4.0,
+  "summary": "NIH计划实施广泛的预印本强制令，可能彻底改变学术出版格局。这与条目11内容呼应，对科研界影响深远。"
+ },
+ {
+  "time": "2026-12-04 15:44",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
+  "link": "https://www.nature.com/articles/d41586-026-03971-7",
+  "score": 4.0,
+  "summary": "指出互联网安全急需进行“后量子”升级。这对应对未来量子计算机带来的密码学安全威胁至关重要。"
+ },
+ {
+  "time": "2026-12-04 15:44",
+  "source": "Nature Astronomy",
+  "kind": "论文",
+  "field": "天文与航天",
+  "title": "A partial explosion of a white dwarf star produced the faintest supernova",
+  "link": "https://www.nature.com/articles/s41550-026-03026-x",
+  "score": 4.0,
+  "summary": "研究发现白矮星的部分爆炸产生了迄今最暗的超新星。这揭示了恒星演化和超新星多样性的新机制。"
  }
 ]
