@@ -3368,5 +3368,55 @@
   "link": "https://www.nature.com/articles/s41550-026-02978-4",
   "score": 4.0,
   "summary": "研究表明双中子星系统中的极端偏心率可以在无需奇异物理的情况下形成。这一发现对理解致密双星系统的演化提供了常规物理视角的解释。"
+ },
+ {
+  "time": "2026-12-05 07:45",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "A good shake makes bubbles unpoppable, engineers discover",
+  "link": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
+  "score": 4.0,
+  "summary": "工程师发现适当的晃动可以使气泡变得无法破裂。这一物理现象可能对相关工程和流体力学应用具有重要意义。"
+ },
+ {
+  "time": "2026-12-05 07:45",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "生命科学",
+  "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+  "link": "https://www.nature.com/articles/d41586-026-03930-2",
+  "score": 4.0,
+  "summary": "干细胞治疗心力衰竭显示出良好前景，被形容为“令人兴奋的时代”。这为心血管疾病的再生医学治疗带来了新的希望。"
+ },
+ {
+  "time": "2026-12-05 07:45",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "地球与气候",
+  "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+  "link": "https://www.nature.com/articles/d41586-026-03976-2",
+  "score": 4.0,
+  "summary": "超级厄尔尼诺现象正在达到顶峰，对2027年的预测显示出不祥的迹象。这提醒人们关注未来可能发生的极端气候变化。"
+ },
+ {
+  "time": "2026-12-05 07:45",
+  "source": "Science Advances",
+  "kind": "论文",
+  "field": "物理与化学",
+  "title": "Entanglement distillation rates exceeding the direct transmission bound",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh0530?af=R",
+  "score": 4.0,
+  "summary": "研究实现了超过直接传输界限的纠缠纯化（蒸馏）速率。这对量子通信和量子信息科学的发展具有重要推进作用。"
+ },
+ {
+  "time": "2026-12-05 07:45",
+  "source": "Science Advances",
+  "kind": "论文",
+  "field": "生命科学",
+  "title": "Insight into mechanism and vulnerability from structure of endogenous human noncanonical BAF bound to nucleosome",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef2120?af=R",
+  "score": 4.0,
+  "summary": "解析了结合在核小体上的内源性人源非经典BAF复合物的结构，提供了关于其机制与脆弱性的深入见解。这有助于理解基因组调控和相关疾病的分子基础。"
  }
 ]
