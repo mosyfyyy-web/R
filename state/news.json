@@ -3418,5 +3418,15 @@
   "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef2120?af=R",
   "score": 4.0,
   "summary": "解析了结合在核小体上的内源性人源非经典BAF复合物的结构，提供了关于其机制与脆弱性的深入见解。这有助于理解基因组调控和相关疾病的分子基础。"
+ },
+ {
+  "time": "2026-12-06 01:00",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+  "link": "https://www.nature.com/articles/d41586-026-03994-0",
+  "score": 5.0,
+  "summary": "OpenAI 宣称人工智能在数学领域取得又一突破，成功攻克庞加莱猜想相关问题。这一进展展示了人工智能在解决高度复杂纯数学难题方面的强大潜力，具有重要的学术和技术里程碑意义。"
  }
 ]
