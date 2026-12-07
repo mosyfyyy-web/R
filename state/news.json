@@ -3428,5 +3428,95 @@
   "link": "https://www.nature.com/articles/d41586-026-03994-0",
   "score": 5.0,
   "summary": "OpenAI 宣称人工智能在数学领域取得又一突破，成功攻克庞加莱猜想相关问题。这一进展展示了人工智能在解决高度复杂纯数学难题方面的强大潜力，具有重要的学术和技术里程碑意义。"
+ },
+ {
+  "time": "2026-12-07 22:59",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "生命科学",
+  "title": "Versatile antibody defangs two types of snake-venom toxins",
+  "link": "https://www.nature.com/articles/d41586-026-03901-7",
+  "score": 5.0,
+  "summary": "研究人员开发了一种多功能抗体，能够中和两种不同类型的蛇毒毒素。这一发现有望为开发更广谱的蛇毒解毒剂提供重要途径。"
+ },
+ {
+  "time": "2026-12-07 22:59",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "生命科学",
+  "title": "Cracked — researchers solve the paradox of egg shells",
+  "link": "https://www.nature.com/articles/d41586-026-03990-4",
+  "score": 5.0,
+  "summary": "科学家成功破解了鸟蛋壳结构强度的悖论。这项研究揭示了蛋壳在保护胚胎与顺利孵化之间力学机制的平衡。"
+ },
+ {
+  "time": "2026-12-07 22:59",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "Gaia DR4 Orbital and Mass Constraints on 14 Binaries Proposed to Host Black Holes",
+  "link": "https://arxiv.org/abs/2612.06390",
+  "score": 4.0,
+  "summary": "利用Gaia DR4数据对14个被提议包含黑洞的双星系统给出了轨道和质量限制。这对于搜寻和确认恒星级黑洞具有重要参考价值。"
+ },
+ {
+  "time": "2026-12-07 22:59",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "ZENITH: Spectroscopic confirmation of a UV-luminous galaxy at $z \\approx 13.47$ in the COSMOS field",
+  "link": "https://arxiv.org/abs/2612.06395",
+  "score": 5.0,
+  "summary": "在COSMOS天区光谱证认了一颗红移约为13.47的极紫外发光星系（ZENITH）。该发现刷新并拓展了极早期宇宙星系形成的高红移观测记录。"
+ },
+ {
+  "time": "2026-12-07 22:59",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "Does the Jet of M87* Precess or Wobble?",
+  "link": "https://arxiv.org/abs/2612.06406",
+  "score": 4.0,
+  "summary": "探讨了M87*黑洞喷流是发生进动（Precess）还是晃动（Wobble）。该研究对理解超大质量黑洞磁层及喷流动力学具有重要意义。"
+ },
+ {
+  "time": "2026-12-07 22:59",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "The Multimessenger Treasure TROVE: A Community Tool for Quantitative, Real-time Vetting of Candidate Counterparts",
+  "link": "https://arxiv.org/abs/2612.06408",
+  "score": 4.0,
+  "summary": "推出了多信使宝藏TROVE工具，用于对候选对应体进行量化的实时审查。该社区工具将有效助力多信使天文学的快速响应。"
+ },
+ {
+  "time": "2026-12-07 22:59",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "Euclid Data Release (DR1). The flattening of dark matter haloes from galaxy-galaxy weak lensing",
+  "link": "https://arxiv.org/abs/2612.06413",
+  "score": 4.0,
+  "summary": "基于欧几里得空间望远镜第一批数据释放（Euclid DR1），利用星系-星系弱引力透镜测量了暗物质晕的扁平化特征。对检验宇宙学模型有重要约束作用。"
+ },
+ {
+  "time": "2026-12-07 22:59",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "Orbital Alignment Between Hot Jupiters and Their Cold Friends",
+  "link": "https://arxiv.org/abs/2612.06423",
+  "score": 4.0,
+  "summary": "揭示了热木星与其外侧冷伴星之间的轨道对齐关系。这一发现对理解行星系统的形成历史和动力学演化提供了关键约束。"
+ },
+ {
+  "time": "2026-12-07 22:59",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "技术与工程",
+  "title": "Demonstration of a photonic circuit wavefront sensor",
+  "link": "https://arxiv.org/abs/2612.06425",
+  "score": 4.0,
+  "summary": "成功演示了一种基于集成光子电路的波前传感器。该技术有望大幅缩小自适应光学系统的体积，在天文观测和光学工程中具应用前景。"
  }
 ]
