@@ -3818,5 +3818,75 @@
   "link": "https://www.nature.com/articles/d41586-026-04018-7",
   "score": 4.0,
   "summary": "快速变暖的北极地区在2026年的植被绿色度创下历史新高。该现象凸显了北极气候变暖对生态系统产生的显著影响。"
+ },
+ {
+  "time": "2026-12-10 00:21",
+  "source": "NASA",
+  "kind": "新闻",
+  "field": "天文与航天",
+  "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+  "score": 4.0,
+  "summary": "盖亚（Gaia）卫星发现了数千颗潜在系外行星，极大扩充了候选名单。这一成果展示了盖亚在天体测量领域的卓越性能，为后续系外行星探测奠定了重要基础。"
+ },
+ {
+  "time": "2026-12-10 00:21",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+  "link": "https://www.nature.com/articles/d41586-026-03962-8",
+  "score": 4.0,
+  "summary": "新型超透镜（metalens）技术有望在医疗成像和手机摄像头领域引发变革。该技术通过微纳米结构改变光传播，能够实现轻量化且高性能的光学系统。"
+ },
+ {
+  "time": "2026-12-10 00:21",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "Humanoid robots have achieved a surgical first — what comes next?",
+  "link": "https://www.nature.com/articles/d41586-026-03786-6",
+  "score": 4.0,
+  "summary": "人形机器人首次完成手术辅助任务。这一技术突破预示着机器人辅助外科手术进入了新的发展阶段，具备重大医疗应用潜力。"
+ },
+ {
+  "time": "2026-12-10 00:21",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "生命科学",
+  "title": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
+  "link": "https://www.nature.com/articles/d41586-026-04004-z",
+  "score": 4.0,
+  "summary": "研究揭示了精子中的“剪刀”机制，解释了为何父系线粒体DNA不会遗传给后代。这一发现对于理解线粒体遗传和生物发育具有重要生物学意义。"
+ },
+ {
+  "time": "2026-12-10 00:21",
+  "source": "Nature Astronomy",
+  "kind": "论文",
+  "field": "天文与航天",
+  "title": "Detection of the aromatic molecule benzonitrile towards an accreting prestellar core",
+  "link": "https://www.nature.com/articles/s41550-026-03023-0",
+  "score": 4.0,
+  "summary": "在吸积的原恒星核中探测到了苯甲腈分子。这一发现揭示了星际空间中复杂有机分子的形成机制，为研究行星化学演化提供了新依据。"
+ },
+ {
+  "time": "2026-12-10 00:21",
+  "source": "PNAS",
+  "kind": "论文",
+  "field": "地球与气候",
+  "title": "Unlocking the unparalleled paleoclimate record of Antarctic blue ice areas",
+  "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2603650123?af=R",
+  "score": 4.0,
+  "summary": "阐述了通过南极蓝冰区域获取古气候记录的新方法。这为研究地球长时标的气候演化提供了极具价值的冰芯样本资源。"
+ },
+ {
+  "time": "2026-12-10 00:21",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "Lunar Crater Radio Telescope (LCRT) on the Far-Side of the Moon: NASA Innovative Advanced Concepts (NIAC) Phase 2 Report",
+  "link": "https://arxiv.org/abs/2612.11828",
+  "score": 4.0,
+  "summary": "NASA NIAC关于月球背面射电望远镜（LCRT）的第二阶段报告。该概念对于探索宇宙黑暗时代具有深远的科学潜力。"
  }
 ]
