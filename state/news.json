@@ -3738,5 +3738,85 @@
   "link": "https://arxiv.org/abs/2612.08198",
   "score": 4.0,
   "summary": "计算了旋转黑洞周围大质量盘的引力波特征。该预印本为未来通过引力波探测极端天体物理环境提供了理论模板。"
+ },
+ {
+  "time": "2026-12-09 10:26",
+  "source": "NASA",
+  "kind": "新闻",
+  "field": "天文与航天",
+  "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+  "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+  "score": 4.0,
+  "summary": "美国宇航局与意大利航天局合作建造并发射月球基地生境舱。这一合作标志着国际月球探测基础设施建设的重要进展。"
+ },
+ {
+  "time": "2026-12-09 10:26",
+  "source": "NASA",
+  "kind": "新闻",
+  "field": "天文与航天",
+  "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+  "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+  "score": 5.0,
+  "summary": "NASA的IMAP任务揭示了太阳系边缘的新结构。这一发现深化了人类对太阳风与星际介质相互作用的理解。"
+ },
+ {
+  "time": "2026-12-09 10:26",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "地球与气候",
+  "title": "New York City has a $300 million methane leak",
+  "link": "https://www.science.org/content/article/new-york-city-has-300-million-methane-leak",
+  "score": 4.0,
+  "summary": "纽约市被发现存在价值3亿美元的甲烷泄漏。这一大规模温室气体泄漏对城市环境和气候监测具有重要警示意义。"
+ },
+ {
+  "time": "2026-12-09 10:26",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "物理与化学",
+  "title": "A workhorse of quantum computing gets a long-overdue makeover",
+  "link": "https://www.science.org/content/article/workhorse-quantum-computing-gets-long-overdue-makeover",
+  "score": 4.0,
+  "summary": "量子计算的一项核心技术迎来了长期待定的重大改造。这有望提升量子计算硬件的性能和稳定性。"
+ },
+ {
+  "time": "2026-12-09 10:26",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "物理与化学",
+  "title": "One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
+  "link": "https://www.nature.com/articles/s41586-026-11516-1",
+  "score": 4.0,
+  "summary": "研究人员实现了通过游离胺的C(sp3)–H胺化反应一步合成氮杂环丁烷。该化学合成方法提高了制备特定分子结构的效率。"
+ },
+ {
+  "time": "2026-12-09 10:26",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "地球与气候",
+  "title": "Found: supervolcano’s secret magma stash",
+  "link": "https://www.nature.com/articles/d41586-026-03983-3",
+  "score": 5.0,
+  "summary": "科学家发现了超级火山秘密的岩浆储藏库。这一发现揭示了超级火山的地下结构和喷发机制。"
+ },
+ {
+  "time": "2026-12-09 10:26",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "技术与工程",
+  "title": "A universal log for medical AI",
+  "link": "https://www.nature.com/articles/s41586-026-11510-7",
+  "score": 4.0,
+  "summary": "研究团队开发了一个用于医疗AI的通用日志系统。该系统有助于提高医疗人工智能应用的安全性和透明度。"
+ },
+ {
+  "time": "2026-12-09 10:26",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "地球与气候",
+  "title": "Fast-warming Arctic sets record for greenness in 2026",
+  "link": "https://www.nature.com/articles/d41586-026-04018-7",
+  "score": 4.0,
+  "summary": "快速变暖的北极地区在2026年的植被绿色度创下历史新高。该现象凸显了北极气候变暖对生态系统产生的显著影响。"
  }
 ]
