@@ -3888,5 +3888,65 @@
   "link": "https://arxiv.org/abs/2612.11828",
   "score": 4.0,
   "summary": "NASA NIAC关于月球背面射电望远镜（LCRT）的第二阶段报告。该概念对于探索宇宙黑暗时代具有深远的科学潜力。"
+ },
+ {
+  "time": "2026-12-10 14:43",
+  "source": "NASA",
+  "kind": "新闻",
+  "field": "天文与航天",
+  "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+  "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+  "score": 5.0,
+  "summary": "NASA的钱德拉X射线天文台证实了一对打破纪录的黑洞对。这一重要观测成果对理解超大质量黑洞的演化具有重大意义。"
+ },
+ {
+  "time": "2026-12-10 14:43",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "生命科学",
+  "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+  "link": "https://www.nature.com/articles/d41586-026-04029-4",
+  "score": 4.0,
+  "summary": "通过古人类遗址中的切割痕迹和碎裂头骨，研究人员发现了古代人类屠宰大象的直接证据。这为了解早期人类的生存策略和行为提供了重要考古学线索。"
+ },
+ {
+  "time": "2026-12-10 14:43",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "生命科学",
+  "title": "Ancient DNA traces the origins of European dog breeds",
+  "link": "https://www.nature.com/articles/d41586-026-03619-6",
+  "score": 4.0,
+  "summary": "利用古代DNA技术，研究人员成功追溯了欧洲狗品种的起源与演化历史。该研究加深了人类对家犬驯化和遗传历史的理解。"
+ },
+ {
+  "time": "2026-12-10 14:43",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "地球与气候",
+  "title": "Global warming will weaken ocean currents — could this make Europe colder?",
+  "link": "https://www.nature.com/articles/d41586-026-03617-8",
+  "score": 4.0,
+  "summary": "研究表明全球变暖将削弱海洋环流，并探讨了这是否会导致欧洲变冷的可能性。该研究对于理解未来气候变化及其区域效应具有重要价值。"
+ },
+ {
+  "time": "2026-12-10 14:43",
+  "source": "Nature",
+  "kind": "论文",
+  "field": "技术与工程",
+  "title": "Breakthrough in self-assembly process could usher in next-generation displays",
+  "link": "https://www.nature.com/articles/d41586-026-03688-7",
+  "score": 4.0,
+  "summary": "自组装工艺取得突破，有望开启下一代显示技术的发展。该技术对新型显示面板的制造具有潜在应用前景。"
+ },
+ {
+  "time": "2026-12-10 14:43",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "TESS Reveals the Scaling Between Planet Size and Stellar Mass at the Extremes of the Main Sequence",
+  "link": "https://arxiv.org/abs/2612.13843",
+  "score": 4.0,
+  "summary": "利用TESS卫星的数据，本研究揭示了在主序星两端行星大小与恒星质量之间的标度关系。该发现对行星形成理论在极端恒星环境中的普适性提出了重要约束。"
  }
 ]
