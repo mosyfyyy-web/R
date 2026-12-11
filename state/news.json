@@ -4078,5 +4078,65 @@
   "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei8773?af=R",
   "score": 4.0,
   "summary": "研究发现NINJ1介导了结核分枝杆菌感染的人类巨噬细胞的裂解。这揭示了宿主细胞死亡和结核病免疫病理学的新机制。"
+ },
+ {
+  "time": "2026-12-11 22:50",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "其他",
+  "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+  "link": "https://www.nature.com/articles/d41586-026-03914-2",
+  "score": 4.0,
+  "summary": "文章探讨了人工智能目前尚未攻克的三大数学难题，包括孪生素数猜想、多项式以及良态形状。这对于理解AI在数学前沿的局限性与未来挑战具有重要价值。"
+ },
+ {
+  "time": "2026-12-11 22:50",
+  "source": "Nature",
+  "kind": "新闻",
+  "field": "技术与工程",
+  "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+  "link": "https://www.nature.com/articles/d41586-026-04061-4",
+  "score": 4.0,
+  "summary": "Anthropic联合创始人展望未来，认为几乎所有重要的科学发现都将涉及人工智能。这为评估AI对未来科研范式的深远影响提供了重要观点。"
+ },
+ {
+  "time": "2026-12-11 22:50",
+  "source": "Nature Astronomy",
+  "kind": "论文",
+  "field": "天文与航天",
+  "title": "Polyphosphates in samples from asteroid Bennu",
+  "link": "https://www.nature.com/articles/s41550-026-03037-8",
+  "score": 5.0,
+  "summary": "研究人员在从小行星贝努（Bennu）采集的样本中检测到了多磷酸盐。这一重要发现为理解太阳系早期化学演化提供了关键线索。"
+ },
+ {
+  "time": "2026-12-11 22:50",
+  "source": "Nature Astronomy",
+  "kind": "论文",
+  "field": "天文与航天",
+  "title": "V3101 Cyg as a cataclysmic variable born with a brown dwarf donor",
+  "link": "https://www.nature.com/articles/s41550-026-03028-9",
+  "score": 4.0,
+  "summary": "研究证实天体 V3101 Cyg 是一颗诞生时带有褐矮星供体的激变变星。该成果丰富了对极端恒星系统演化路径的认识。"
+ },
+ {
+  "time": "2026-12-11 22:50",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "VERITAS observations of blazar PKS 0446+11 coincident with astrophysical neutrino candidate IceCube-240105A",
+  "link": "https://arxiv.org/abs/2612.15630",
+  "score": 4.0,
+  "summary": "VERITAS 观测到了与天体物理中微子候选体 IceCube-240105A 重合的耀变体 PKS 0446+11。该多信使天文观测为探究高能中微子起源提供了重要线索。"
+ },
+ {
+  "time": "2026-12-11 22:50",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "field": "天文与航天",
+  "title": "Tidal Rejuvenation: Recent High-Eccentricity Migration as the Origin of WASP-107 b's Inflated Radius Today",
+  "link": "https://arxiv.org/abs/2612.15650",
+  "score": 4.0,
+  "summary": "提出潮汐回春机制（近期高偏心率迁移）是系外行星 WASP-107 b 当前膨胀半径的起源。该研究对解释奇特系外行星的物理结构具有重要意义。"
  }
 ]
