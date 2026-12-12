@@ -1,5 +1,5 @@
 {
- "time": "2026-12-11 22:50",
+ "time": "2026-12-12 15:34",
  "sources": {
   "NASA": 10,
   "ESA": 12,
@@ -9,10 +9,9 @@
   "Nature Human Behaviour": 8,
   "Science Advances": 12,
   "PNAS": 12,
-  "arXiv astro-ph": 12
+  "arXiv astro-ph": 0
  },
- "new_items": 27,
- "kept": 6,
- "raindrop": "ok, 添加 6 条",
- "pushed": 1
+ "new_items": 30,
+ "kept": 8,
+ "raindrop": "ok, 添加 8 条"
 }

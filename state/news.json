@@ -4138,5 +4138,85 @@
   "link": "https://arxiv.org/abs/2612.15650",
   "score": 4.0,
   "summary": "提出潮汐回春机制（近期高偏心率迁移）是系外行星 WASP-107 b 当前膨胀半径的起源。该研究对解释奇特系外行星的物理结构具有重要意义。"
+ },
+ {
+  "time": "2026-12-12 15:34",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "地球与气候",
+  "title": "Southern Ocean nears ominous shell-dissolving threshold",
+  "link": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+  "score": 4.0,
+  "summary": "南大洋正接近一个令人担忧的、会导致贝壳溶解的酸化临界点。这对海洋生态系统和全球气候变化研究具有重要警示意义。"
+ },
+ {
+  "time": "2026-12-12 15:34",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "生命科学",
+  "title": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+  "link": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material",
+  "score": 4.0,
+  "summary": "研究人员在石笋中发现隐藏的DNA，这可能为测定古代遗传物质年代开辟新方法。该技术突破有望拓展古DNA研究的边界。"
+ },
+ {
+  "time": "2026-12-12 15:34",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "field": "地球与气候",
+  "title": "Trigger for Earth’s greatest mass extinction may be buried in the mantle",
+  "link": "https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle",
+  "score": 4.0,
+  "summary": "地球最大规模物种大灭绝的诱因可能埋藏在地幔深处。该观点为理解地球深部过程与宏观生物灭绝事件的联系提供了新视角。"
+ },
+ {
+  "time": "2026-12-12 15:34",
+  "source": "Science Advances",
+  "kind": "论文",
+  "field": "生命科学",
+  "title": "Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeb7781?af=R",
+  "score": 4.0,
+  "summary": "空间蛋白质组学揭示了控制卵巢癌细胞存活的细胞内色氨酸代谢机制。该发现有助于理解肿瘤代谢并寻找潜在干预靶点。"
+ },
+ {
+  "time": "2026-12-12 15:34",
+  "source": "Science Advances",
+  "kind": "论文",
+  "field": "技术与工程",
+  "title": "A stable coin-sized helicopter design with sufficient lift for autonomy",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed1031?af=R",
+  "score": 4.0,
+  "summary": "设计了一种具有足够自主飞行升力的稳定硬币大小直升机。该微型飞行器设计在微型化机器人和无人机技术具有重要应用潜力。"
+ },
+ {
+  "time": "2026-12-12 15:34",
+  "source": "Science Advances",
+  "kind": "论文",
+  "field": "生命科学",
+  "title": "Neo-interaction of mutant KRAS with Janus kinase 1",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed7152?af=R",
+  "score": 4.0,
+  "summary": "发现了突变型KRAS与Janus激酶1之间的新相互作用。这为理解癌症相关信号转导通路提供了重要分子机制。"
+ },
+ {
+  "time": "2026-12-12 15:34",
+  "source": "Science Advances",
+  "kind": "论文",
+  "field": "物理与化学",
+  "title": "Converting coherence into work with a cyclic quantum engine",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef9880?af=R",
+  "score": 4.0,
+  "summary": "实现了利用循环量子引擎将量子相干性转化为功。该研究在量子热力学和能量转换领域具有重要的理论探索意义。"
+ },
+ {
+  "time": "2026-12-12 15:34",
+  "source": "Science Advances",
+  "kind": "论文",
+  "field": "生命科学",
+  "title": "Physical context shapes morphogen patterning in human neuroepithelial organoids",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg4680?af=R",
+  "score": 4.0,
+  "summary": "研究表明物理环境（背景）塑造了人类神经上皮类器官中的形态发生素图式。这展示了生物物理力学在线粒体或组织发育及类器官构建中的关键作用。"
  }
 ]
