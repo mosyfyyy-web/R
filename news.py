@@ -9,6 +9,8 @@ from pathlib import Path
 from llm import ask, push_long
 
 RTOKEN = os.environ.get("RAINDROP_TOKEN", "").strip()
+UNPAYWALL_EMAIL = os.environ.get("UNPAYWALL_EMAIL", "news-bot@users.noreply.github.com")
+FREE_SOURCES = {"NASA", "ESA", "arXiv astro-ph", "Science Advances", "Science 新闻"}
 RD = "https://api.raindrop.io/rest/v1"
 FIELDS = ["天文与航天", "物理与化学", "生命科学", "心理与神经", "地球与气候", "技术与工程", "其他"]
 PER_SOURCE = 12
@@ -97,6 +99,34 @@ def score(items, status):
     return keep
 
 
+def doi_of(link):
+    m = re.search(r"nature\.com/articles/([A-Za-z0-9\-\.]+)", link)
+    if m:
+        return "10.1038/" + m.group(1)
+    m = re.search(r"(10\.\d{4,9}/[^\s?#]+)", link)
+    return m.group(1) if m else None
+
+
+def access(k):
+    """Return (tag, free_url). Free by source, else ask Unpaywall; unknown when it cannot tell."""
+    if k["source"] in FREE_SOURCES or "/articles/d41586" in k["link"] or "arxiv.org" in k["link"]:
+        return "可免费读", ""
+    doi = doi_of(k["link"])
+    if not doi:
+        return "未知", ""
+    try:
+        r = requests.get(f"https://api.unpaywall.org/v2/{doi}", params={"email": UNPAYWALL_EMAIL}, timeout=15)
+        if r.status_code == 200:
+            d = r.json()
+            if d.get("is_oa"):
+                loc = d.get("best_oa_location") or {}
+                return "可免费读", loc.get("url_for_pdf") or loc.get("url") or ""
+            return "付费", ""
+    except Exception:
+        pass
+    return "未知", ""
+
+
 def rd(path, payload=None):
     h = {"Authorization": f"Bearer {RTOKEN}"}
     r = (requests.post(RD + path, headers=h, json=payload, timeout=60) if payload is not None
@@ -116,8 +146,9 @@ def to_raindrop(keep, status):
             if f not in cols:
                 cols[f] = rd("/collection", {"title": f})["item"]["_id"]
         rd("/raindrops", {"items": [{
-            "link": k["link"], "title": k["title"][:200], "excerpt": k["summary"],
-            "tags": [k["kind"], k["source"]], "collection": {"$id": cols[k["field"]]}} for k in keep]})
+            "link": k["link"], "title": k["title"][:200],
+            "excerpt": k["summary"] + (f"\n免费全文: {k['free_url']}" if k.get("free_url") else ""),
+            "tags": [k["kind"], k["source"], k.get("access", "未知")], "collection": {"$id": cols[k["field"]]}} for k in keep]})
         status["raindrop"] = f"ok, 添加 {len(keep)} 条"
     except Exception as e:
         status["raindrop"] = f"失败: {e}"
@@ -147,6 +178,12 @@ def main():
     keep = score(items, status) if items else []
     status["kept"] = len(keep)
 
+    n0 = len(keep)
+    for k in keep:
+        k["access"], k["free_url"] = access(k)
+    keep = [k for k in keep if not (k["access"] == "付费" and k["score"] < 5)]
+    status["dropped_paywalled"] = n0 - len(keep)
+    status["kept"] = len(keep)
     rd_ok = True
     if keep:
         to_raindrop(keep, status)
@@ -154,13 +191,13 @@ def main():
     if keep and rd_ok:
         store = Path("state/news.json")
         hist = json.loads(store.read_text(encoding="utf-8")) if store.exists() else []
-        hist = (hist + [{"time": status["time"], "source": k["source"], "kind": k["kind"], "field": k["field"],
+        hist = (hist + [{"time": status["time"], "source": k["source"], "kind": k["kind"], "access": k["access"], "field": k["field"],
                          "title": k["title"], "link": k["link"], "score": k["score"], "summary": k["summary"]}
                         for k in keep])[-500:]
         store.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
         push_items = [k for k in keep if k["score"] >= 6]
         if push_items and not first:
-            body = "\n\n".join(f"【{k['kind']}·{k['source']}】{k['title'][:100]}\n{k['summary']}\n{k['link']}" for k in push_items)
+            body = "\n\n".join(f"【{k['kind']}·{k['source']}·{k['access']}】{k['title'][:100]}\n{k['summary']}\n{k['link']}" for k in push_items)
             push_long(f"科学快讯 {len(push_items)} 条", body, "", group="科学快讯")
             status["pushed"] = len(push_items)
 
