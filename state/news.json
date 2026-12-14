@@ -4218,5 +4218,38 @@
   "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg4680?af=R",
   "score": 4.0,
   "summary": "研究表明物理环境（背景）塑造了人类神经上皮类器官中的形态发生素图式。这展示了生物物理力学在线粒体或组织发育及类器官构建中的关键作用。"
+ },
+ {
+  "time": "2026-12-15 06:15",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "First all-white adult panda spotted in wild",
+  "link": "https://www.science.org/content/article/first-all-white-adult-panda-spotted-wild",
+  "score": 4.0,
+  "summary": "科学新闻报道在野外首次拍摄到全身纯白的成年大熊猫。这一罕见发现为研究大熊猫白化突变提供了珍贵资料。"
+ },
+ {
+  "time": "2026-12-15 06:15",
+  "source": "Nature",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "其他",
+  "title": "Is mathematics solved? How AI took over a field in four years",
+  "link": "https://www.nature.com/articles/d41586-026-04090-z",
+  "score": 4.0,
+  "summary": "《自然》探讨了人工智能在四年内如何迅速进军并改变数学领域。引发了数学界对AI辅助证明与“数学是否已被攻克”的广泛思考。"
+ },
+ {
+  "time": "2026-12-15 06:15",
+  "source": "Nature",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "其他",
+  "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+  "link": "https://www.nature.com/articles/d41586-026-04079-8",
+  "score": 4.0,
+  "summary": "《自然》报道了OpenAI最新数学成果引发研究人员震惊的事件。人工智能在解决复杂数学问题上展现出极高的天赋。"
  }
 ]
