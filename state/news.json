@@ -4251,5 +4251,49 @@
   "link": "https://www.nature.com/articles/d41586-026-04079-8",
   "score": 4.0,
   "summary": "《自然》报道了OpenAI最新数学成果引发研究人员震惊的事件。人工智能在解决复杂数学问题上展现出极高的天赋。"
+ },
+ {
+  "time": "2026-12-16 00:38",
+  "source": "NASA",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+  "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+  "score": 4.0,
+  "summary": "NASA探测器在太阳系边缘发现并绘制了全新的结构。这项发现深化了我们对太阳风与星际空间相互作用区域的理解。"
+ },
+ {
+  "time": "2026-12-16 00:38",
+  "source": "NASA",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "Hubble Reveals the Darker Side of Star Formation",
+  "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+  "score": 4.0,
+  "summary": "哈勃望远镜揭示了恒星形成过程中被尘埃遮蔽的“阴暗面”。通过红外成像，天文学家得以观测到以往被完全掩盖的恒星诞生细节。"
+ },
+ {
+  "time": "2026-12-16 00:38",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "Earth’s ancient magnetic field was nearly as strong as today’s",
+  "link": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
+  "score": 4.0,
+  "summary": "研究发现地球古代磁场强度几乎与今日相当。这一结果挑战了关于地核演化和行星磁场产生机制的传统认知。"
+ },
+ {
+  "time": "2026-12-16 00:38",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "其他",
+  "title": "AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators",
+  "link": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
+  "score": 5.0,
+  "summary": "人工智能被用于识别由随机数生成器伪造数据的虚假论文。这一成果对净化科研诚信环境、识别学术造假具有重要工具价值。"
  }
 ]
