@@ -4295,5 +4295,49 @@
   "link": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
   "score": 5.0,
   "summary": "人工智能被用于识别由随机数生成器伪造数据的虚假论文。这一成果对净化科研诚信环境、识别学术造假具有重要工具价值。"
+ },
+ {
+  "time": "2026-12-16 15:57",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "Neural mechanism for hot flashes pinned down in mouse study",
+  "link": "https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study",
+  "score": 4.0,
+  "summary": "一项小鼠研究确定了女性潮热的潜在神经机制。这为理解更年期相关症状的生理调控提供了重要线索。"
+ },
+ {
+  "time": "2026-12-16 15:57",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "其他",
+  "title": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+  "link": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+  "score": 4.0,
+  "summary": "英国一家资助机构在经历AI评审的反对后重新使用人类同行评议，结果显示出明显差异。这引发了对AI在科研资助决策中作用的反思。"
+ },
+ {
+  "time": "2026-12-16 15:57",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "Evidence that we age in ‘bursts’ may be a statistical illusion",
+  "link": "https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion",
+  "score": 4.0,
+  "summary": "近期关于人类衰老呈现“爆发式”发生的研究证据可能只是一种统计学幻觉。这表明对复杂生物学现象的数据解读需要谨慎。"
+ },
+ {
+  "time": "2026-12-16 15:57",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "Naked mole rats can breathe through their skin",
+  "link": "https://www.science.org/content/article/naked-mole-rats-can-breathe-through-their-skin",
+  "score": 4.0,
+  "summary": "裸鼹鼠被发现可以通过其皮肤进行呼吸。这一独特的生理机制展示了它们对极端地下环境的高度适应。"
  }
 ]
