@@ -4339,5 +4339,126 @@
   "link": "https://www.science.org/content/article/naked-mole-rats-can-breathe-through-their-skin",
   "score": 4.0,
   "summary": "裸鼹鼠被发现可以通过其皮肤进行呼吸。这一独特的生理机制展示了它们对极端地下环境的高度适应。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "NASA",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+  "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+  "score": 4.0,
+  "summary": "科学家利用远距离观测地球闪烁海洋的方法来辅助寻找宜居系外行星。这为搜寻外星生命提供了新视角。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "OpenAI Foundation emerges as a major funder of biomedical research",
+  "link": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
+  "score": 4.0,
+  "summary": "OpenAI 基金会崭露头角，成为生物医学研究的重要资助者。科技巨头的资金流向正深刻影响生命科学研究格局。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Nature",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+  "link": "https://www.nature.com/articles/d41586-026-04137-1",
+  "score": 5.0,
+  "summary": "欧洲在一次“历史性”举动中启动了人类载人航天计划。这标志着欧洲航天战略的重大转变。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Nature",
+  "kind": "地球与气候",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "Tyres on the road going round and round darken distant ice and snow",
+  "link": "https://www.nature.com/articles/d41586-026-04076-x",
+  "score": 4.0,
+  "summary": "研究发现道路轮胎磨损产生的颗粒物飘落并使远处的冰雪变黑。这揭示了人类活动对遥远冰冻圈意想不到的污染机制。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Nature",
+  "kind": "综述",
+  "access": "可免费读",
+  "field": "技术与工程",
+  "title": "How 3D printing could reduce humanity’s ‘material footprint’",
+  "link": "https://www.nature.com/articles/d41586-026-03981-5",
+  "score": 4.0,
+  "summary": "探讨了3D打印技术如何减少人类的“物质足迹”。这对未来可持续制造和资源节约具有重要参考价值。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "物理与化学",
+  "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+  "link": "https://www.nature.com/articles/d41586-026-03861-y",
+  "score": 5.0,
+  "summary": "超高压实验中观察到了接近 0 °C 的超导现象。这一突破刷新了超导转变温度的纪录。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "物理与化学",
+  "title": "Superconductors achieve temperature milestone after decades",
+  "link": "https://www.nature.com/articles/d41586-026-04102-y",
+  "score": 5.0,
+  "summary": "经过几十年的研究，超导体在温度里程碑上取得重大突破。这解决了凝聚态物理长期以来的重要目标。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "物理与化学",
+  "title": "Electron ‘ripples’ used to image altermagnetism",
+  "link": "https://www.nature.com/articles/d41586-026-03687-8",
+  "score": 5.0,
+  "summary": "利用电子“涟漪”成功对交变磁性（altermagnetism）进行了成像。这项技术突破有助于深入理解新型磁性材料。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
+  "link": "https://www.nature.com/articles/d41586-026-03701-z",
+  "score": 4.0,
+  "summary": "通过腮曳虫（priapulid）基因组测序，阐明了蜕皮无脊椎动物的演化历程。这为理解早期动物进化提供了关键基因证据。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+  "link": "https://www.nature.com/articles/d41586-026-03857-8",
+  "score": 4.0,
+  "summary": "研究表明，利用“外星人视角”的地球观测数据可以用来寻找其他宜居行星。这为地外生命探测提供了新的方法论。"
+ },
+ {
+  "time": "2026-12-17 02:49",
+  "source": "Nature Astronomy",
+  "kind": "论文",
+  "access": "未知",
+  "field": "天文与航天",
+  "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
+  "link": "https://www.nature.com/articles/s41550-026-03022-1",
+  "score": 4.0,
+  "summary": "高灵敏度射电观测在一个正在吸积的预恒星核中检测到了芳香族化学成分。这为研究恒星及行星系统形成前的有机化学提供了新证据。"
  }
 ]
