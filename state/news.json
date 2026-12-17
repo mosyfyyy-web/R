@@ -4537,5 +4537,38 @@
   "link": "https://www.nature.com/articles/d41586-026-04134-4",
   "score": 4.0,
   "summary": "在一名儿童患者死亡后，一项关于基因编辑的动物研究被撤稿。该事件引发了对基因编辑临床前研究安全性的高度关注与反思。"
+ },
+ {
+  "time": "2026-12-18 03:38",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "技术与工程",
+  "title": "Science ’s 2026 Breakthrough of the Year: AI transforms math",
+  "link": "https://www.science.org/content/article/breakthrough-2026",
+  "score": 6.0,
+  "summary": "《科学》杂志评选出2026年度突破：人工智能彻底变革了数学研究。这一里程碑式的进展标志着AI在解决深奥数学难题和推动理论数学发展方面取得了历史性突破。"
+ },
+ {
+  "time": "2026-12-18 03:38",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "U.S. company moves to fix sickle cell disease mutations directly in patients",
+  "link": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients",
+  "score": 5.0,
+  "summary": "美国一家公司开始在患者体内直接修复镰状细胞贫血症的基因突变。这一临床进展代表了基因编辑疗法向直接体内治疗迈出的重要一步。"
+ },
+ {
+  "time": "2026-12-18 03:38",
+  "source": "Nature",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "其他",
+  "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+  "link": "https://www.nature.com/articles/d41586-026-04116-6",
+  "score": 4.0,
+  "summary": "人工智能工具标记出了数百篇疑似由随机数生成器制造假数据的学术论文。这一发现揭示了当前学术界严重的伪造数据问题，对维护科研诚信具有重要警示意义。"
  }
 ]
