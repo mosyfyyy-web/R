@@ -4570,5 +4570,71 @@
   "link": "https://www.nature.com/articles/d41586-026-04116-6",
   "score": 4.0,
   "summary": "人工智能工具标记出了数百篇疑似由随机数生成器制造假数据的学术论文。这一发现揭示了当前学术界严重的伪造数据问题，对维护科研诚信具有重要警示意义。"
+ },
+ {
+  "time": "2026-12-18 07:29",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "心理与神经",
+  "title": "New brain-stimulation approach could create richer visual experiences for blind people",
+  "link": "https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people",
+  "score": 4.0,
+  "summary": "科学家开发了一种新的脑刺激方法，有望为盲人带来更丰富、更细腻的视觉体验。这项进展在神经工程学和视力恢复领域具有很高的实用价值和探索意义。"
+ },
+ {
+  "time": "2026-12-18 07:29",
+  "source": "Nature",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "Naked mole rats can breathe through their skin",
+  "link": "https://www.nature.com/articles/d41586-026-04132-6",
+  "score": 4.0,
+  "summary": "研究发现裸鼹鼠不仅通过肺部呼吸，还能够通过皮肤进行气体交换以适应极端环境。这一有趣的生理发现拓展了我们对哺乳动物呼吸机制的认知。"
+ },
+ {
+  "time": "2026-12-18 07:29",
+  "source": "Nature",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "This Moon rock could be long-sought piece of lunar mantle",
+  "link": "https://www.nature.com/articles/d41586-026-04158-w",
+  "score": 4.0,
+  "summary": "一块新研究的月球岩石可能是长期寻找的月幔物质片段。该发现对于理解月球的内部结构和早期演化具有重要意义。"
+ },
+ {
+  "time": "2026-12-18 07:29",
+  "source": "Nature",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "技术与工程",
+  "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+  "link": "https://www.nature.com/articles/d41586-026-04156-y",
+  "score": 4.0,
+  "summary": "AI公司Anthropic发布了数百个生物学猜想，并设立1亿美元资助用于对其进行实验测试。这体现了人工智能与前沿生命科学结合的新趋势。"
+ },
+ {
+  "time": "2026-12-18 07:29",
+  "source": "Science Advances",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "Rock diversity revealed by pinpoint landing: Japan’s first lunar lander uncovers mantle-crust evolution at Mare Nectaris",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef2247?af=R",
+  "score": 4.0,
+  "summary": "日本首个月球着陆器通过精准着陆揭示了酒海（Mare Nectaris）的岩石多样性，并揭示了月壳与月幔的演化过程。这一成果增进了对月球地质演化的理解。"
+ },
+ {
+  "time": "2026-12-18 07:29",
+  "source": "Science Advances",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "心理与神经",
+  "title": "Cell-type–resolved ligand-receptor connectome of the human brain and its disruption in Alzheimer’s disease",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef9922?af=R",
+  "score": 4.0,
+  "summary": "研究人员绘制了人类大脑细胞类型解析的配体-受体连接组，并揭示了其在阿尔茨海默病中的破坏情况。该研究为理解阿尔茨海默病的细胞级病理机制提供了重要线索。"
  }
 ]
