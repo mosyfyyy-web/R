@@ -4647,5 +4647,38 @@
   "link": "https://www.science.org/content/article/these-giant-sail-backed-dinosaurs-bit-each-other-face",
   "score": 4.0,
   "summary": "古生物学研究发现，这些长有巨大背帆的恐龙会在面部互相咬噬。这一有趣的动物行为新发现增进了我们对古代脊椎动物社交或竞争习性的理解。"
+ },
+ {
+  "time": "2026-12-18 19:06",
+  "source": "NASA",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+  "score": 4.0,
+  "summary": "APOD展示了一对候选引力透镜伽马射线暴（GRB），这为研究宇宙高能现象提供了新的视角。通过引力透镜观测GRB有助于精确测定其距离及演化过程。"
+ },
+ {
+  "time": "2026-12-18 19:06",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "RomanXYZ II: The discovery of a $z\\sim1$ LRD from the Roman Space Telescope Commissioning Data",
+  "link": "https://arxiv.org/abs/2612.27363",
+  "score": 4.0,
+  "summary": "基于Roman太空望远镜的早期调试数据，发现了红移约1的致密红星系（LRD）。此发现展示了新望远镜强大的深空观测能力，并为早期宇宙星系形成提供了数据支撑。"
+ },
+ {
+  "time": "2026-12-18 19:06",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "RomanXYZ I. Galaxies and the Cosmic Web at Cosmic Noon from Roman Commissioning Grism Spectroscopy",
+  "link": "https://arxiv.org/abs/2612.27364",
+  "score": 4.0,
+  "summary": "利用Roman望远镜的调试光谱数据分析了宇宙正午时期的星系分布与宇宙网结构。该研究标志着大视场红外巡天在绘制宇宙大尺度结构方面迈出了重要一步。"
  }
 ]
