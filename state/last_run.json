@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20 04:10",
+ "time": "2026-12-20 18:42",
  "sources": {
   "NASA": 10,
   "ESA": 12,
@@ -11,7 +11,7 @@
   "PNAS": 12,
   "arXiv astro-ph": 0
  },
- "new_items": 1,
+ "new_items": 2,
  "kept": 0,
  "dropped_paywalled": 0
 }
