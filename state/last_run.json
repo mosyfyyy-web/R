@@ -1,7 +1,7 @@
 {
- "time": "2026-12-21 22:53",
+ "time": "2026-12-22 06:28",
  "sources": {
-  "NASA": 10,
+  "NASA": "失败: mismatched tag: line 6, column 2",
   "ESA": 12,
   "Science 新闻": 10,
   "Nature": 12,
@@ -11,10 +11,8 @@
   "PNAS": 12,
   "arXiv astro-ph": 12
  },
- "new_items": 21,
- "llm_errors": [
-  "所有模型失败: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
- ],
- "kept": 0,
- "dropped_paywalled": 0
+ "new_items": 27,
+ "kept": 6,
+ "dropped_paywalled": 0,
+ "raindrop": "ok, 添加 6 条"
 }
