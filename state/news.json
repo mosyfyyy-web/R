@@ -4845,5 +4845,38 @@
   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
   "score": 4.0,
   "summary": "利用哈勃太空望远镜的数据，科学家成功解开了某颗蛋形矮行星的内部结构之谜。这项研究增进了人们对太阳系矮行星物理特性和内部演化的理解。"
+ },
+ {
+  "time": "2026-12-22 19:18",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "心理与神经",
+  "title": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
+  "link": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+  "score": 4.0,
+  "summary": "研究人员利用脑部扫描技术，成功预测了幼儿未来出现重度自闭症的可能性。这一发现有助于实现自闭症的早期筛查与个性化干预。"
+ },
+ {
+  "time": "2026-12-22 19:18",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "Security camera captures quake splitting the earth",
+  "link": "https://www.science.org/content/article/security-camera-captures-quake-splitting-earth",
+  "score": 4.0,
+  "summary": "安全摄像头首次捕捉到了地震导致地表裂开的罕见实景画面。这为地质学研究和地表断裂过程提供了直观的视觉证据。"
+ },
+ {
+  "time": "2026-12-22 19:18",
+  "source": "Nature",
+  "kind": "生命科学",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "What is the function of consciousness? The answer could shape AI",
+  "link": "https://www.nature.com/articles/d41586-026-04185-7",
+  "score": 4.0,
+  "summary": "探讨意识的具体功能及其科学本质，并指出对该问题的解答可能会反过来塑造人工智能的发展方向。这对于理解心智与AI的交叉领域具有重要启发。"
  }
 ]

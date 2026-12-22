@@ -1,18 +1,18 @@
 {
- "time": "2026-12-22 11:46",
+ "time": "2026-12-22 19:18",
  "sources": {
   "NASA": 10,
   "ESA": 12,
-  "Science 新闻": "失败: not well-formed (invalid token): line 1, column 1341",
+  "Science 新闻": 10,
   "Nature": 12,
   "Nature Astronomy": 8,
   "Nature Human Behaviour": 8,
-  "Science Advances": "失败: not well-formed (invalid token): line 1, column 1341",
-  "PNAS": "失败: not well-formed (invalid token): line 1, column 1341",
+  "Science Advances": 12,
+  "PNAS": 12,
   "arXiv astro-ph": 12
  },
- "new_items": 11,
- "kept": 1,
+ "new_items": 19,
+ "kept": 3,
  "dropped_paywalled": 0,
- "raindrop": "ok, 添加 1 条"
+ "raindrop": "ok, 添加 3 条"
 }
