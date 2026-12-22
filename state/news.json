@@ -4834,5 +4834,16 @@
   "link": "https://www.nature.com/articles/s41562-026-02624-z",
   "score": 4.0,
   "summary": "研究表明，经过任务优化的感官不确定性计算模型能够准确复现人类在决策中的置信度判断。这为理解人类大脑如何评估自身决策的可靠性提供了计算框架。"
+ },
+ {
+  "time": "2026-12-22 11:46",
+  "source": "NASA",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+  "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+  "score": 4.0,
+  "summary": "利用哈勃太空望远镜的数据，科学家成功解开了某颗蛋形矮行星的内部结构之谜。这项研究增进了人们对太阳系矮行星物理特性和内部演化的理解。"
  }
 ]
