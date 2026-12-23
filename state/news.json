@@ -4955,5 +4955,60 @@
   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2626088123?af=R",
   "score": 4.0,
   "summary": "研究发现，外周病毒感染能够改善阿尔茨海默病小鼠模型中的β-淀粉样蛋白病理。这一意外发现为阿尔茨海默病的免疫干预提供了新的研究方向。"
+ },
+ {
+  "time": "2026-12-24 03:52",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "未知",
+  "field": "生命科学",
+  "title": "Defective human somitogenesis in the absence of HOX genes",
+  "link": "https://www.nature.com/articles/s41586-026-11564-7",
+  "score": 4.0,
+  "summary": "研究发现，在缺乏HOX基因的情况下，人类体节发生过程会出现缺陷。这揭示了HOX基因在人类早期胚胎发育中的关键调控作用。"
+ },
+ {
+  "time": "2026-12-24 03:52",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+  "link": "https://www.nature.com/articles/d41586-026-03609-8",
+  "score": 4.0,
+  "summary": "科学家在中国南方发现的古代牙齿属于一个未得到解决的古人类谱系。这一发现丰富了我们对东亚地区人类演化多样性的认识。"
+ },
+ {
+  "time": "2026-12-24 03:52",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "技术与工程",
+  "title": "Robotic telesurgery brings surgical expertise across continents",
+  "link": "https://www.nature.com/articles/d41586-026-03946-8",
+  "score": 4.0,
+  "summary": "机器人远程手术成功实现了跨洲际的 surgical 专业技术共享。该研究展示了远程医疗和机器人技术在突破地理限制方面的巨大潜力。"
+ },
+ {
+  "time": "2026-12-24 03:52",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+  "link": "https://www.nature.com/articles/d41586-026-04180-y",
+  "score": 4.0,
+  "summary": "研究表明，气候变化导致夜间生成更多云层，从而进一步放大了全球变暖效应。这一发现揭示了夜间云量变化对地球辐射平衡的重要影响。"
+ },
+ {
+  "time": "2026-12-24 03:52",
+  "source": "Nature",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "技术与工程",
+  "title": "AI can use smartwatch signals to detect high blood pressure",
+  "link": "https://www.nature.com/articles/d41586-026-03871-w",
+  "score": 4.0,
+  "summary": "研究表明，人工智能可以通过分析智能手表采集的信号来检测高血压。这一成果为日常非侵入式心血管健康监测提供了新的可能。"
  }
 ]
