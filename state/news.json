@@ -4922,5 +4922,38 @@
   "link": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
   "score": 4.0,
   "summary": "在世界最大的AI会议上，自动化科学研究成为了全场关注的焦点。这展示了人工智能在接管和加速科研流程方面的新趋势。"
+ },
+ {
+  "time": "2026-12-23 21:33",
+  "source": "PNAS",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "Strong yet hidden changes in riverine floods across the globe",
+  "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2627100123?af=R",
+  "score": 4.0,
+  "summary": "研究发现全球河流洪水正经历强烈但此前未被察觉的变化。这一发现对全球水资源管理和防洪减灾具有重要意义。"
+ },
+ {
+  "time": "2026-12-23 21:33",
+  "source": "PNAS",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "其他",
+  "title": "Metabolic profiling identifies earliest known incense use in a monumental Neolithic stone structure in Arabia",
+  "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620708123?af=R",
+  "score": 4.0,
+  "summary": "通过代谢谱分析，科学家在阿拉伯一处新石器时代巨石建筑中识别出了迄今已知最早的香料使用证据。该发现丰富了古代人类的生活和文化认知。"
+ },
+ {
+  "time": "2026-12-23 21:33",
+  "source": "PNAS",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "心理与神经",
+  "title": "Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer’s disease mouse model",
+  "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2626088123?af=R",
+  "score": 4.0,
+  "summary": "研究发现，外周病毒感染能够改善阿尔茨海默病小鼠模型中的β-淀粉样蛋白病理。这一意外发现为阿尔茨海默病的免疫干预提供了新的研究方向。"
  }
 ]
