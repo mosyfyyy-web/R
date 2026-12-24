@@ -1,5 +1,5 @@
 {
- "time": "2026-12-24 03:52",
+ "time": "2026-12-24 08:09",
  "sources": {
   "NASA": 10,
   "ESA": 12,
@@ -11,8 +11,10 @@
   "PNAS": 12,
   "arXiv astro-ph": 12
  },
- "new_items": 13,
- "kept": 5,
- "dropped_paywalled": 0,
- "raindrop": "ok, 添加 5 条"
+ "new_items": 1,
+ "llm_errors": [
+  "无法解析评分结果"
+ ],
+ "kept": 0,
+ "dropped_paywalled": 0
 }
