@@ -5010,5 +5010,16 @@
   "link": "https://www.nature.com/articles/d41586-026-03871-w",
   "score": 4.0,
   "summary": "研究表明，人工智能可以通过分析智能手表采集的信号来检测高血压。这一成果为日常非侵入式心血管健康监测提供了新的可能。"
+ },
+ {
+  "time": "2026-12-24 15:16",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "Gaia Exoplanet Orbits, Demographics, and Evolution Survey (GEODES) III: Twin Binaries Are Rare Among Gaia's G Dwarf Planet Candidates and Common Among M Dwarfs",
+  "link": "https://arxiv.org/abs/2612.37897",
+  "score": 4.0,
+  "summary": "GEODES项目揭示了G型和M型矮星系统中伴星的统计分布差异。该发现对于理解行星系统的形成与演化机制具有参考价值。"
  }
 ]
