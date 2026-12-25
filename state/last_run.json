@@ -1,17 +1,17 @@
 {
- "time": "2026-12-25 05:13",
+ "time": "2026-12-25 18:11",
  "sources": {
   "NASA": 10,
   "ESA": 12,
   "Science 新闻": 10,
-  "Nature": "失败: syntax error: line 1, column 0",
+  "Nature": 12,
   "Nature Astronomy": "失败: syntax error: line 1, column 0",
   "Nature Human Behaviour": "失败: syntax error: line 1, column 0",
   "Science Advances": 12,
   "PNAS": 12,
   "arXiv astro-ph": 12
  },
- "new_items": 2,
+ "new_items": 13,
  "kept": 1,
  "dropped_paywalled": 0,
  "raindrop": "ok, 添加 1 条"
