@@ -1,18 +1,17 @@
 {
- "time": "2026-12-25 18:11",
+ "time": "2026-12-26 17:41",
  "sources": {
   "NASA": 10,
   "ESA": 12,
   "Science 新闻": 10,
-  "Nature": 12,
+  "Nature": "失败: syntax error: line 1, column 0",
   "Nature Astronomy": "失败: syntax error: line 1, column 0",
   "Nature Human Behaviour": "失败: syntax error: line 1, column 0",
   "Science Advances": 12,
   "PNAS": 12,
-  "arXiv astro-ph": 12
+  "arXiv astro-ph": 0
  },
- "new_items": 13,
- "kept": 1,
- "dropped_paywalled": 0,
- "raindrop": "ok, 添加 1 条"
+ "new_items": 1,
+ "kept": 0,
+ "dropped_paywalled": 0
 }
