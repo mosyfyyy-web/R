@@ -1,16 +1,6 @@
 [
  {
   "time": "2026-10-22 21:59",
-  "source": "ESA",
-  "kind": "新闻",
-  "field": "天文与航天",
-  "title": "Solar Orbiter tracks origin of mysterious magnetic switchbacks",
-  "link": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_tracks_origin_of_mysterious_magnetic_switchbacks",
-  "score": 4.0,
-  "summary": "太阳轨道飞行器（Solar Orbiter）追踪到了神秘太阳磁场折流（switchbacks）的起源。这对于理解太阳风动力学具有重要科学价值。"
- },
- {
-  "time": "2026-10-22 21:59",
   "source": "Science 新闻",
   "kind": "新闻",
   "field": "物理与化学",
@@ -5077,5 +5067,16 @@
   "link": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
   "score": 4.0,
   "summary": "厄尔尼诺现象给亚马逊地区带来了严重干旱，并引发了数千起火灾。这突显了气候极端事件对全球重要生态系统造成的毁灭性影响，具有重要的现实意义。"
+ },
+ {
+  "time": "2026-12-30 06:39",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "心理与神经",
+  "title": "Lab animals may have bad psychedelic trips that confound hallucinogen studies",
+  "link": "https://www.science.org/content/article/lab-animals-may-have-bad-psychedelic-trips-confound-hallucinogen-studies",
+  "score": 4.0,
+  "summary": "实验动物在服用迷幻药时可能会经历“坏旅程”（bad trips），从而混淆了相关的致幻剂药理学研究结果。这一发现提醒研究人员在评估迷幻药效应时需要考虑动物的主观心理状态。"
  }
 ]
