@@ -4,16 +4,6 @@
   "source": "ESA",
   "kind": "新闻",
   "field": "天文与航天",
-  "title": "MMX lifts off to Mars’s moon Phobos",
-  "link": "https://www.esa.int/ESA_Multimedia/Images/2026/10/MMX_lifts_off_to_Mars_s_moon_Phobos",
-  "score": 4.0,
-  "summary": "MMX（火星卫星探测计划）成功发射前往火星的卫星火卫一。这是一项重大的深空探测航天任务。"
- },
- {
-  "time": "2026-10-22 21:59",
-  "source": "ESA",
-  "kind": "新闻",
-  "field": "天文与航天",
   "title": "Solar Orbiter tracks origin of mysterious magnetic switchbacks",
   "link": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_tracks_origin_of_mysterious_magnetic_switchbacks",
   "score": 4.0,
@@ -5076,5 +5066,16 @@
   "link": "https://arxiv.org/abs/2612.39803",
   "score": 4.0,
   "summary": "该研究指出早期宇宙中神秘的“小红点”存在于低质量暗物质晕中，这挑战了现有的星系形成模型。这一发现对于理解星系与其暗物质晕之间的演化关系具有重要意义。"
+ },
+ {
+  "time": "2026-12-29 08:56",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+  "link": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+  "score": 4.0,
+  "summary": "厄尔尼诺现象给亚马逊地区带来了严重干旱，并引发了数千起火灾。这突显了气候极端事件对全球重要生态系统造成的毁灭性影响，具有重要的现实意义。"
  }
 ]
