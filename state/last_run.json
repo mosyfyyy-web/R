@@ -1,5 +1,5 @@
 {
- "time": "2026-12-29 16:03",
+ "time": "2026-12-30 00:25",
  "sources": {
   "NASA": 10,
   "ESA": 12,
@@ -9,9 +9,9 @@
   "Nature Human Behaviour": "失败: syntax error: line 1, column 0",
   "Science Advances": 12,
   "PNAS": 12,
-  "arXiv astro-ph": 0
+  "arXiv astro-ph": 12
  },
- "new_items": 2,
+ "new_items": 13,
  "kept": 0,
  "dropped_paywalled": 0
 }
