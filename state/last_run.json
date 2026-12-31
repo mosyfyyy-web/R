@@ -1,7 +1,7 @@
 {
- "time": "2026-12-31 15:51",
+ "time": "2027-01-01 00:15",
  "sources": {
-  "NASA": "失败: mismatched tag: line 6, column 2",
+  "NASA": 10,
   "ESA": 12,
   "Science 新闻": 10,
   "Nature": 12,
@@ -11,8 +11,7 @@
   "PNAS": 12,
   "arXiv astro-ph": 12
  },
- "new_items": 12,
- "kept": 2,
- "dropped_paywalled": 0,
- "raindrop": "ok, 添加 2 条"
+ "new_items": 3,
+ "kept": 0,
+ "dropped_paywalled": 0
 }
