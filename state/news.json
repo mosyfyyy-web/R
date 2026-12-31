@@ -2,16 +2,6 @@
  {
   "time": "2026-10-22 21:59",
   "source": "Nature",
-  "kind": "论文",
-  "field": "物理与化学",
-  "title": "De novo design of enantioselective artificial metalloenzyme photocatalysts",
-  "link": "https://www.nature.com/articles/s41586-026-11317-6",
-  "score": 4.0,
-  "summary": "研究人员实现了对对映选择性人工金属酶光催化剂的从头设计。该成果拓展了人工酶催化和绿色合成的边界。"
- },
- {
-  "time": "2026-10-22 21:59",
-  "source": "Nature",
   "kind": "新闻",
   "field": "天文与航天",
   "title": "Surprise! White dwarf stars come in a rainbow of colours",
@@ -5082,5 +5072,16 @@
   "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2521811123?af=R",
   "score": 4.0,
   "summary": "研究表明人工智能模型不仅可以预测人类的记忆检索过程，还能对其进行协作调控。这一成果为人机认知交互和记忆辅助提供了新的技术途径。"
+ },
+ {
+  "time": "2026-12-31 08:58",
+  "source": "Science 新闻",
+  "kind": "新闻",
+  "access": "可免费读",
+  "field": "其他",
+  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+  "score": 4.0,
+  "summary": "利用人工智能对科学论文进行审计以检测问题，引发了关于学术界究竟是诚实错误还是学术欺诈的广泛讨论。这种新技术工具在净化科研环境的同时，也带来了准确性和标准的新争议。"
  }
 ]
