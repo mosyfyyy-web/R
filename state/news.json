@@ -4,26 +4,6 @@
   "source": "Nature",
   "kind": "论文",
   "field": "心理与神经",
-  "title": "Teen depression and anxiety predicted by childhood brain development",
-  "link": "https://www.nature.com/articles/d41586-026-03357-9",
-  "score": 4.0,
-  "summary": "研究发现，儿童时期的脑部发育可以预测青少年时期的抑郁和焦虑风险。该发现为早期心理健康干预提供了神经生物学依据。"
- },
- {
-  "time": "2026-10-22 21:59",
-  "source": "Nature",
-  "kind": "新闻",
-  "field": "地球与气候",
-  "title": "Global emissions slow — but world hurtles towards 2 °C of warming",
-  "link": "https://www.nature.com/articles/d41586-026-03355-x",
-  "score": 4.0,
-  "summary": "全球碳排放增速放缓，但世界仍朝着升温2摄氏度的目标快速推进。该报道警示全球气候行动仍需进一步加速。"
- },
- {
-  "time": "2026-10-22 21:59",
-  "source": "Nature",
-  "kind": "论文",
-  "field": "心理与神经",
   "title": "Huge mapping study reveals how your brain tracks what your body is feeling",
   "link": "https://www.nature.com/articles/d41586-026-03334-2",
   "score": 4.0,
@@ -5085,5 +5065,27 @@
   "link": "https://arxiv.org/abs/2612.47295",
   "score": 4.0,
   "summary": "研究前瞻性地探讨了利用Gaia DR4天体测量质量来寻找宜居带巨行星候选体。这些目标未来可用于搜寻系外卫星及特洛伊天体。"
+ },
+ {
+  "time": "2027-01-01 20:30",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "Millisecond-scale structures in stellar winds of massive stars probed by fast radio bursts",
+  "link": "https://arxiv.org/abs/2612.49189",
+  "score": 4.0,
+  "summary": "研究展示了如何利用快速射电暴探测大质量恒星恒星风中的毫秒级结构。这一新方法为研究恒星风提供了独特的观测视角。"
+ },
+ {
+  "time": "2027-01-01 20:30",
+  "source": "arXiv astro-ph",
+  "kind": "预印本",
+  "access": "可免费读",
+  "field": "天文与航天",
+  "title": "Gaia DR4 Reveals the Retrograde Orbit and Kozai Libration of the Eccentric Giant Planet HD 4113 Ab",
+  "link": "https://arxiv.org/abs/2612.49222",
+  "score": 4.0,
+  "summary": "借助Gaia DR4数据，研究揭示了偏心巨行星HD 4113 Ab的逆行轨道和Kozai天平动。这深化了对特殊行星系统动力学演化的理解。"
  }
 ]

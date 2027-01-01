@@ -1,5 +1,5 @@
 {
- "time": "2027-01-01 11:41",
+ "time": "2027-01-01 20:30",
  "sources": {
   "NASA": 10,
   "ESA": 12,
@@ -11,7 +11,8 @@
   "PNAS": 12,
   "arXiv astro-ph": 12
  },
- "new_items": 1,
- "kept": 0,
- "dropped_paywalled": 0
+ "new_items": 14,
+ "kept": 2,
+ "dropped_paywalled": 0,
+ "raindrop": "ok, 添加 2 条"
 }
