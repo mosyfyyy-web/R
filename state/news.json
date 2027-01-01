@@ -1,56 +1,6 @@
 [
  {
   "time": "2026-10-22 21:59",
-  "source": "Nature",
-  "kind": "论文",
-  "field": "心理与神经",
-  "title": "Huge mapping study reveals how your brain tracks what your body is feeling",
-  "link": "https://www.nature.com/articles/d41586-026-03334-2",
-  "score": 4.0,
-  "summary": "一项大型绘图研究揭示了大脑如何追踪身体的各种感觉。该成果加深了人类对体感皮层功能组织架构的理解。"
- },
- {
-  "time": "2026-10-22 21:59",
-  "source": "Nature",
-  "kind": "论文",
-  "field": "物理与化学",
-  "title": "Plastics embedded with enzymes degrade readily in the sea",
-  "link": "https://www.nature.com/articles/d41586-026-03282-x",
-  "score": 4.0,
-  "summary": "研究表明，嵌入酶的塑料能够在海水中轻易降解。这为解决日益严重的海洋塑料污染问题提供了一种新材料方案。"
- },
- {
-  "time": "2026-10-22 21:59",
-  "source": "Nature Astronomy",
-  "kind": "论文",
-  "field": "天文与航天",
-  "title": "A self-shadowing black hole accretion disk at sub-Eddington luminosities",
-  "link": "https://www.nature.com/articles/s41550-026-03005-2",
-  "score": 4.0,
-  "summary": "天文学家在亚爱丁顿光度下观测到了一个自我遮蔽的黑洞吸积盘。这为研究黑洞及其周围物质的物理机制提供了新数据。"
- },
- {
-  "time": "2026-10-22 21:59",
-  "source": "Nature Astronomy",
-  "kind": "论文",
-  "field": "天文与航天",
-  "title": "Lyman continuum escape during the onset of galactic winds in compact starbursts",
-  "link": "https://www.nature.com/articles/s41550-026-02999-z",
-  "score": 4.0,
-  "summary": "研究探讨了致密星爆星系中星系风爆发时莱曼连续光谱的逃逸现象。这有助于解释早期宇宙的再电离过程。"
- },
- {
-  "time": "2026-10-22 21:59",
-  "source": "Nature Astronomy",
-  "kind": "论文",
-  "field": "天文与航天",
-  "title": "A spatial map of the atmospheric limb of a hot Jupiter",
-  "link": "https://www.nature.com/articles/s41550-026-02986-4",
-  "score": 4.0,
-  "summary": "本研究绘制了热木星大气边缘的空间图谱。该成果增进了对系外行星大气结构和气候动态的认识。"
- },
- {
-  "time": "2026-10-22 21:59",
   "source": "Nature Astronomy",
   "kind": "论文",
   "field": "天文与航天",
@@ -5087,5 +5037,60 @@
   "link": "https://arxiv.org/abs/2612.49222",
   "score": 4.0,
   "summary": "借助Gaia DR4数据，研究揭示了偏心巨行星HD 4113 Ab的逆行轨道和Kozai天平动。这深化了对特殊行星系统动力学演化的理解。"
+ },
+ {
+  "time": "2027-01-02 04:46",
+  "source": "Science Advances",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "生命科学",
+  "title": "Rare species advantage in Antarctic lakes",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg5603?af=R",
+  "score": 4.0,
+  "summary": "本研究揭示了南极湖泊中稀有物种的优势现象。这一发现增进了人们对极端生态系统中生物多样性维持机制的理解。"
+ },
+ {
+  "time": "2027-01-02 04:46",
+  "source": "Science Advances",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "Thirteen years later, fault deformation and persistent low stress in the maximum slip area of the 2011 Mw 9.1 Tohoku-Oki earthquake",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4793?af=R",
+  "score": 4.0,
+  "summary": "通过对2011年日本东北巨震最大滑动区十三年后的观测，研究人员揭示了断层变形与持续低应力状态。这有助于深入理解巨型地震后断层的愈合与应力演化过程。"
+ },
+ {
+  "time": "2027-01-02 04:46",
+  "source": "Science Advances",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "Metamorphic dehydration reactions trigger slow slip events in subduction zones",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed9019?af=R",
+  "score": 4.0,
+  "summary": "本研究发现变质脱水反应是触发俯冲带慢滑移事件的关键机制。这一成果为揭示板块交界处复杂的地震活动和滑动行为提供了重要动力学证据。"
+ },
+ {
+  "time": "2027-01-02 04:46",
+  "source": "Science Advances",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "心理与神经",
+  "title": "A mechanical theory for the formation of short association fibers in the brain",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef8487?af=R",
+  "score": 4.0,
+  "summary": "本研究提出了一种关于大脑短联络纤维形成的力学理论。该理论从生物力学角度解释了大脑皮层复杂神经纤维连接的构型机制。"
+ },
+ {
+  "time": "2027-01-02 04:46",
+  "source": "Science Advances",
+  "kind": "论文",
+  "access": "可免费读",
+  "field": "地球与气候",
+  "title": "Osmium isotope evidence for enhanced oxidative weathering of sedimentary rocks in the early Paleogene hothouse world",
+  "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg5467?af=R",
+  "score": 4.0,
+  "summary": "本研究利用锇同位素证据揭示了早期古近纪温室世界中沉积岩风化增强的现象。这对理解地球历史极端气候下的碳循环与风化反馈具有重要意义。"
  }
 ]
